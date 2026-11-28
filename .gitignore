@@ -1,0 +1,17 @@
+# colcon build output
+build/
+install/
+log/
+
+# Python virtual environments
+code/myenv/
+**/.venv/
+**/myenv/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# editor type stubs
+code/src/typings/
+EOF

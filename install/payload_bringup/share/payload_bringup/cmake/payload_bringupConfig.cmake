@@ -1,1 +1,0 @@
-/home/waqar/SCRB-SP-27-00-0-S-Software-and-Automation/build/payload_bringup/ament_cmake_core/payload_bringupConfig.cmake
