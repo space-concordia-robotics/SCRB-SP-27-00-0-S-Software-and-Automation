@@ -1,1 +1,0 @@
-/home/waqar/SCRB-SP-27-00-0-S-Software-and-Automation/code/src/payload_bringup/scripts/make_controllers_yaml.py
